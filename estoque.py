@@ -13,7 +13,7 @@ def criar_tabela():
             CREATE TABLE IF NOT EXISTS produtos (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 nome TEXT NOT NULL,
-                categoria TEXT NOT NULL,
+                codigo TEXT NOT NULL,
                 quantidade INTEGER NOT NULL,
                 preco REAL NOT NULL
             )
